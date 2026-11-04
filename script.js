@@ -119,4 +119,28 @@
   qsa('#contact-form input, #contact-form textarea').forEach(field => field.addEventListener('input', () => field.removeAttribute('aria-invalid')));
   const year = qs('#year');
   if (year) year.textContent = String(new Date().getFullYear());
+
+  const marqueeTrack = qs('.marquee-track');
+  const marqueeFrame = qs('.marquee');
+  function fillMarquee() {
+    const group = marqueeTrack?.querySelector('.marquee-group');
+    const unit = group?.querySelector('span');
+    if (!group || !unit || !marqueeFrame) return;
+    const needed = marqueeFrame.clientWidth + unit.offsetWidth;
+    let grew = false;
+    while (group.scrollWidth < needed) {
+      group.appendChild(unit.cloneNode(true));
+      grew = true;
+    }
+    if (!group.nextElementSibling || grew) {
+      group.nextElementSibling?.remove();
+      const copy = group.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      marqueeTrack.appendChild(copy);
+      marqueeTrack.style.setProperty('--marquee-duration', `${(group.scrollWidth / unit.offsetWidth) * 34}s`);
+    }
+  }
+  fillMarquee();
+  document.fonts?.ready.then(fillMarquee);
+  window.addEventListener('resize', fillMarquee);
 })();
