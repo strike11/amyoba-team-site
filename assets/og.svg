@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fffaf4"/>
+  <ellipse cx="1020" cy="120" rx="240" ry="170" fill="#e3d8fb"/>
+  <ellipse cx="160" cy="560" rx="230" ry="150" fill="#ffddcc"/>
+  <ellipse cx="980" cy="540" rx="150" ry="110" fill="#d9f2df"/>
+  <text x="80" y="250" fill="#302c36" font-family="Avenir Next, Gill Sans, Trebuchet MS, sans-serif" font-size="84" font-weight="600">Amyoba Team</text>
+  <text x="80" y="330" fill="#77717b" font-family="Avenir Next, Gill Sans, Trebuchet MS, sans-serif" font-size="34" font-weight="600">Independent app studio</text>
+  <text x="80" y="430" fill="#9a7abb" font-family="Avenir Next, Gill Sans, Trebuchet MS, sans-serif" font-size="30" font-weight="600">Now making Settee, a home for two</text>
+</svg>
