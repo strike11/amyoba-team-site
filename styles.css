@@ -51,7 +51,7 @@
 .missing{padding:72px 0 120px}
 .missing h1{max-width:12em}
 .team-section{padding:20px 0 120px}
-.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
 .team-card{background:#fffdf9;border:1px solid rgba(48,44,54,.06);border-radius:30px;padding:16px 16px 28px;transition:transform .3s,box-shadow .3s}
 .team-card:hover{transform:translateY(-7px);box-shadow:0 20px 25px rgba(56,45,68,.08)}
 .team-portrait{aspect-ratio:1;border-radius:24px;position:relative;overflow:hidden;display:grid;place-items:center}
@@ -60,11 +60,13 @@
 .team-portrait-sun{background:linear-gradient(155deg,#ffe7c2 0%,#ffd3be 100%)}
 .team-portrait-mint{background:linear-gradient(155deg,#d9f2df 0%,#c9e7f4 100%)}
 .team-portrait-lilac{background:linear-gradient(155deg,#f8d6e4 0%,#e4d8fb 100%)}
+.team-portrait-peach{background:linear-gradient(155deg,#ffe6d6 0%,#f8c9dc 100%)}
 .team-blob{position:absolute;left:50%;top:50%;width:68%;height:68%;border-radius:46% 54% 50% 48%;background:rgba(255,255,255,.42);transform:translate(-50%,-50%) rotate(-10deg)}
 .team-initials{position:relative;z-index:1;font:600 clamp(64px,6vw,96px) var(--font-display);letter-spacing:-.06em;line-height:1}
 .team-portrait-sun .team-initials{color:#c4784e}
 .team-portrait-mint .team-initials{color:#3d8668}
 .team-portrait-lilac .team-initials{color:#9a6ea8}
+.team-portrait-peach .team-initials{color:#b36884}
 .team-doodle{position:absolute;z-index:2;display:grid;place-items:center;width:58px;height:58px;border-radius:50%;font:600 28px/1 var(--font-display);box-shadow:0 10px 18px rgba(67,52,87,.12);background:#fffdfb}
 .doodle-star{top:16px;right:16px;background:#ffe5a8;color:#e39a3c;transform:rotate(14deg);font-size:30px}
 .doodle-heart{left:16px;bottom:16px;background:#f9d9e1;color:#e2909f;transform:rotate(-12deg);font-size:32px}
@@ -72,8 +74,14 @@
 .doodle-arrow{right:16px;bottom:18px;background:#fff;color:#3f8762;transform:rotate(8deg);font-size:30px}
 .doodle-flower{top:14px;right:18px;background:#fff;color:#b07bc4;transform:rotate(12deg);font-size:32px}
 .doodle-sun{left:18px;bottom:16px;background:#ffe5a8;color:#e39a3c;transform:rotate(-8deg);font-size:30px}
+.doodle-note{top:16px;right:16px;background:#fff1b9;color:#a86686;transform:rotate(12deg);font-size:32px}
 .team-card h3{font-size:28px;font-weight:500;margin:20px 8px 0;line-height:1.15}
 .team-card p{margin:8px 8px 0;font-size:13px;font-weight:700;line-height:1.5;color:#6c6570}
+.team-alias{display:block;margin-top:5px;font:700 13px var(--font-body);letter-spacing:.04em;color:#a26383}
+.team-links{margin:16px 8px 0}
+.team-link{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:38px;padding:8px 14px;border:1px solid #e8c9da;border-radius:999px;background:#fff;color:#6e3f65;font-size:12px;font-weight:800;transition:background .2s,transform .2s}
+.team-link:hover{background:#fbe9f2;transform:translateY(-2px)}
+.team-link span{font-size:16px;line-height:1}
 .contact-copy a,.footer-bottom a{border-bottom:1px solid transparent}
 .contact-copy a{font-weight:800;border-bottom-color:currentColor}
 .footer-right a[href^="mailto:"]{font-weight:700;color:#8a6278}
@@ -96,5 +104,7 @@
 .float-b{bottom:128px}
 @media(max-width:650px){.studio-cluster{transform:rotate(4deg) scale(.88)}.float-b{bottom:78px}}
 @media(max-width:900px){.desktop-nav{gap:12px}.desktop-nav a{font-size:12px}.header-cta{padding:12px 12px 12px 14px;gap:8px}}
-@media(max-width:900px){.team-section{padding:8px 0 80px}.team-grid{grid-template-columns:1fr;gap:14px}.team-card{display:grid;grid-template-columns:minmax(132px,220px) 1fr;column-gap:20px;align-items:center;padding:14px}.team-portrait{grid-row:span 2}.team-card h3{margin:0;font-size:clamp(24px,3vw,32px);align-self:end}.team-card p{margin:6px 0 0;align-self:start}.team-doodle{width:48px;height:48px}.doodle-star,.doodle-flower{top:12px;right:12px;font-size:22px}.doodle-spark{top:12px;left:12px;font-size:20px}.doodle-heart,.doodle-sun{left:12px;bottom:12px;font-size:22px}.doodle-arrow{right:12px;bottom:12px;font-size:22px}}
-@media(max-width:520px){.team-card{grid-template-columns:120px 1fr;column-gap:14px;padding:12px}.team-card h3{font-size:22px}.team-card p{font-size:12px}.team-doodle{width:34px;height:34px}.doodle-star,.doodle-flower{top:8px;right:8px;font-size:16px}.doodle-spark{top:8px;left:8px;font-size:15px}.doodle-heart,.doodle-sun{left:8px;bottom:8px;font-size:16px}.doodle-arrow{right:8px;bottom:8px;font-size:16px}}
+@media(max-width:900px){.team-section{padding:8px 0 80px}.team-grid{grid-template-columns:1fr;gap:14px}.team-card{display:grid;grid-template-columns:minmax(132px,220px) 1fr;column-gap:20px;align-items:center;padding:14px}.team-portrait{grid-row:span 3}.team-card h3{margin:0;font-size:clamp(24px,3vw,32px);align-self:end}.team-card p{margin:6px 0 0;align-self:start}.team-links{margin:10px 0 0;align-self:start}.team-doodle{width:48px;height:48px}.doodle-star,.doodle-flower,.doodle-note{top:12px;right:12px;font-size:22px}.doodle-spark{top:12px;left:12px;font-size:20px}.doodle-heart,.doodle-sun{left:12px;bottom:12px;font-size:22px}.doodle-arrow{right:12px;bottom:12px;font-size:22px}}
+@media(max-width:520px){.team-card{grid-template-columns:120px 1fr;column-gap:14px;padding:12px}.team-card h3{font-size:22px}.team-card p{font-size:12px}.team-doodle{width:34px;height:34px}.doodle-star,.doodle-flower,.doodle-note{top:8px;right:8px;font-size:16px}.doodle-spark{top:8px;left:8px;font-size:15px}.doodle-heart,.doodle-sun{left:8px;bottom:8px;font-size:16px}.doodle-arrow{right:8px;bottom:8px;font-size:16px}}
+
+@media(min-width:901px) and (max-width:1100px){.team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
