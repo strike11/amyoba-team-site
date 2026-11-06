@@ -89,15 +89,12 @@
 .cluster-sheet{position:absolute;left:78px;top:78px;width:286px;height:360px;background:#fffdfb;border-radius:40px;transform:rotate(7deg);box-shadow:0 28px 46px rgba(67,52,87,.14)}
 .cluster-flower{position:absolute;left:18px;top:8px;z-index:3;font:150px/.8 var(--font-display);color:#a88bd1;transform:rotate(-16deg);filter:drop-shadow(8px 8px 0 rgba(255,255,255,.55))}
 .cluster-flower i{position:absolute;right:6px;top:8px;font:normal 36px var(--font-display);color:#f3e7a4}
-.bloom-face{position:absolute;left:108px;top:86px;z-index:2;width:230px;height:230px;background:#f6b6a1;border:4px solid #785b5e;border-radius:48% 52% 44% 56%;transform:rotate(-10deg);box-shadow:10px 16px 0 rgba(255,255,255,.45)}
-.bloom-face:after{content:"";position:absolute;width:46%;height:24%;left:14%;top:12%;background:rgba(255,255,255,.28);border-radius:50%;transform:rotate(-28deg)}
-.bloom-eye{position:absolute;width:9px;height:18px;background:#59444e;border-radius:50%;top:42%}
-.bloom-eye:first-child{left:31%}
-.bloom-eye:nth-child(2){right:31%}
-.bloom-mouth{position:absolute;left:50%;top:54%;width:24%;height:16%;transform:translateX(-50%);border-bottom:5px solid #59444e;border-radius:0 0 40px 40px}
-.bloom-cheek{position:absolute;top:58%;width:16%;height:8%;background:#ed8e8f;border-radius:50%}
-.bloom-cheek.left{left:12%}
-.bloom-cheek.right{right:12%}
+.cluster-heads{position:absolute;inset:0;z-index:2;pointer-events:none}
+.cluster-heads img{position:absolute;height:auto}
+.head-aleksandr{width:168px;left:142px;top:4px;z-index:2;transform:rotate(-4deg)}
+.head-diyor{width:146px;left:36px;top:92px;z-index:3;transform:rotate(-11deg)}
+.head-alisa{width:140px;left:228px;top:118px;z-index:4;transform:rotate(6deg)}
+.head-emir{width:138px;left:152px;top:236px;z-index:5;transform:rotate(4deg)}
 .cluster-mint{position:absolute;left:6px;bottom:42px;z-index:3;width:132px;height:132px;border-radius:50%;background:#93cfac;display:grid;place-items:center;box-shadow:-14px 8px 0 #b8e5c4;transform:rotate(-8deg)}
 .cluster-mint span{font:700 64px var(--font-display);color:#3f8762;transform:rotate(-16deg);line-height:1}
 .cluster-mint i{position:absolute;right:-8px;top:-6px;font:normal 36px var(--font-display);color:#6aa184}
