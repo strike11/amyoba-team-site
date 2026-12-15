@@ -1,6 +1,6 @@
 # Amyoba Team
 
-Studio site for [teamamyoba.com](https://teamamyoba.com/). Plain HTML, CSS, and JavaScript. No build step and no dependencies.
+Studio site for [teamamyoba.com](https://amyoba.com/). Plain HTML, CSS, and JavaScript. No build step and no dependencies.
 
 Settee, the app the studio is making now, lives at [settee.app](https://settee.app/).
 
