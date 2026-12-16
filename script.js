@@ -63,6 +63,35 @@
   const year = qs('#year');
   if (year) year.textContent = String(new Date().getFullYear());
 
+  const copyBtn = qs('[data-copy-email]');
+  if (copyBtn) {
+    let resetTimer = null;
+    copyBtn.addEventListener('click', async () => {
+      const email = copyBtn.dataset.copyEmail || 'hello@amyoba.com';
+      try {
+        if (navigator.clipboard?.writeText && window.isSecureContext) {
+          await navigator.clipboard.writeText(email);
+        } else {
+          const input = document.createElement('input');
+          input.value = email;
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand('copy');
+          input.remove();
+        }
+        copyBtn.textContent = 'Copied ✓';
+        copyBtn.classList.add('is-copied');
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(() => {
+          copyBtn.textContent = 'Copy address';
+          copyBtn.classList.remove('is-copied');
+        }, 2200);
+      } catch {
+        window.location.href = `mailto:${email}`;
+      }
+    });
+  }
+
   const marqueeTrack = qs('.marquee-track');
   const marqueeFrame = qs('.marquee');
   function fillMarquee() {

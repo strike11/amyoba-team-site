@@ -29,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -114,7 +114,7 @@
     ]
   }
   </script>
-  <script defer src="script.js"></script>
+  <script defer src="script.js?v=4"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -318,8 +318,21 @@
               <p>A collaboration, a press note, or a hello to the studio. Write to us anytime.</p>
               <div class="contact-note"><span class="contact-note-sun">☀</span><span>good ideas start with <strong>hello.</strong></span></div>
             </div>
-            <div class="contact-cta">
-              <a class="button button-dark" href="mailto:hello@amyoba.com">hello@amyoba.com <span class="btn-arrow" aria-hidden="true">↗</span></a>
+            <div class="contact-card">
+              <div class="contact-card-top">
+                <span class="contact-card-label">Direct inbox ✿</span>
+                <span class="contact-card-stars" aria-hidden="true">✦</span>
+              </div>
+              <a class="contact-email-display" href="mailto:hello@amyoba.com">hello@amyoba.com</a>
+              <p class="contact-card-note">For collaborations, partnerships, press, or just saying hi to the six of us.</p>
+              <div class="contact-card-actions">
+                <a class="button button-dark contact-primary-btn" href="mailto:hello@amyoba.com">Write an email <span class="btn-arrow" aria-hidden="true">↗</span></a>
+                <button class="button contact-copy-btn" type="button" data-copy-email="hello@amyoba.com">Copy address</button>
+              </div>
+              <div class="contact-card-tags" aria-hidden="true">
+                <span>✦ Studio &amp; Press</span>
+                <span>♡ Replies in ~1 day</span>
+              </div>
             </div>
           </div>
         </div>
