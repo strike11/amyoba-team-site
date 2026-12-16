@@ -261,9 +261,15 @@
               <div class="section-kicker"><span class="kicker-star">✦</span> 03 / OUR TEAM</div>
               <h2 id="team-title">Our team.<br><span class="serif-ish">The six of us.</span></h2>
             </div>
-            <p>Design, infrastructure, rapid product ideas, marketing, and the music that gives Settee its feeling.</p>
+            <div class="team-heading-side">
+              <p>Design, infrastructure, rapid product ideas, marketing, and the music that gives Settee its feeling.</p>
+              <div class="team-controls" aria-label="Scroll team list">
+                <button class="team-nav-btn" type="button" data-team-scroll="-1" aria-label="Previous team members" aria-controls="team-track">←</button>
+                <button class="team-nav-btn" type="button" data-team-scroll="1" aria-label="Next team members" aria-controls="team-track">→</button>
+              </div>
+            </div>
           </div>
-          <div class="team-grid">
+          <div class="team-grid" id="team-track" tabindex="0" aria-label="Team members">
             <article class="team-card reveal">
               <div class="team-portrait team-portrait-sun">
                 <img loading="lazy" decoding="async" src="assets/team/diyor.jpg" alt="" width="640" height="640">
@@ -315,7 +321,7 @@
             </article>
             <article class="team-card reveal delay-1">
               <div class="team-portrait team-portrait-butter">
-                <img loading="lazy" decoding="async" src="assets/team/zayir.jpg" alt="" width="640" height="640">
+                <img loading="lazy" decoding="async" src="assets/team/zayir.jpg?v=2" alt="" width="640" height="640">
               </div>
               <h3>Zayir Abdullaev</h3>
               <p>Marketing &amp; Gen Z / Alpha Content Creator</p>

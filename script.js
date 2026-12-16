@@ -143,4 +143,49 @@
   fillMarquee();
   document.fonts?.ready.then(fillMarquee);
   window.addEventListener('resize', fillMarquee);
+
+  const teamTrack = qs('#team-track');
+  const teamButtons = qsa('[data-team-scroll]');
+  if (teamTrack) {
+    const updateTeamButtons = () => {
+      const maxScroll = Math.max(0, teamTrack.scrollWidth - teamTrack.clientWidth - 2);
+      teamButtons.forEach(btn => {
+        const dir = Number(btn.dataset.teamScroll);
+        btn.disabled = dir < 0 ? teamTrack.scrollLeft <= 2 : teamTrack.scrollLeft >= maxScroll;
+      });
+    };
+    teamButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const dir = Number(btn.dataset.teamScroll);
+        const card = qs('.team-card', teamTrack);
+        const gap = parseFloat(getComputedStyle(teamTrack).columnGap || getComputedStyle(teamTrack).gap) || 22;
+        const step = (card?.offsetWidth || 292) + gap;
+        teamTrack.scrollBy({ left: dir * step, behavior: 'smooth' });
+      });
+    });
+    teamTrack.addEventListener('scroll', updateTeamButtons, { passive: true });
+    window.addEventListener('resize', updateTeamButtons);
+    updateTeamButtons();
+
+    let isDown = false, startX = 0, startLeft = 0;
+    teamTrack.addEventListener('pointerdown', e => {
+      if (e.pointerType !== 'mouse' || e.button !== 0 || e.target.closest('a,button')) return;
+      isDown = true;
+      startX = e.clientX;
+      startLeft = teamTrack.scrollLeft;
+      teamTrack.classList.add('is-dragging');
+      teamTrack.setPointerCapture(e.pointerId);
+    });
+    teamTrack.addEventListener('pointermove', e => {
+      if (!isDown) return;
+      teamTrack.scrollLeft = startLeft - (e.clientX - startX);
+    });
+    const endDrag = () => {
+      if (!isDown) return;
+      isDown = false;
+      teamTrack.classList.remove('is-dragging');
+    };
+    teamTrack.addEventListener('pointerup', endDrag);
+    teamTrack.addEventListener('pointercancel', endDrag);
+  }
 })();
