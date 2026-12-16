@@ -51,7 +51,7 @@
 .missing{padding:72px 0 120px}
 .missing h1{max-width:12em}
 .team-section{padding:20px 0 120px}
-.team-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .team-card{background:#fffdf9;border:1px solid rgba(48,44,54,.06);border-radius:30px;padding:16px 16px 28px;transition:transform .3s,box-shadow .3s}
 .team-card:hover{transform:translateY(-7px);box-shadow:0 20px 25px rgba(56,45,68,.08)}
 .team-portrait{aspect-ratio:1;border-radius:24px;position:relative;overflow:hidden;display:grid;place-items:center}
@@ -61,6 +61,8 @@
 .team-portrait-mint{background:linear-gradient(155deg,#d9f2df 0%,#c9e7f4 100%)}
 .team-portrait-lilac{background:linear-gradient(155deg,#f8d6e4 0%,#e4d8fb 100%)}
 .team-portrait-peach{background:linear-gradient(155deg,#ffe6d6 0%,#f8c9dc 100%)}
+.team-portrait-sky{background:linear-gradient(155deg,#d8eafa 0%,#e3d8fb 100%)}
+.team-portrait-butter{background:linear-gradient(155deg,#ffe5a8 0%,#f9d9e1 100%)}
 .team-blob{position:absolute;left:50%;top:50%;width:68%;height:68%;border-radius:46% 54% 50% 48%;background:rgba(255,255,255,.42);transform:translate(-50%,-50%) rotate(-10deg)}
 .team-initials{position:relative;z-index:1;font:600 clamp(64px,6vw,96px) var(--font-display);letter-spacing:-.06em;line-height:1}
 .team-portrait-sun .team-initials{color:#c4784e}
