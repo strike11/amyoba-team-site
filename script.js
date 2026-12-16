@@ -2,8 +2,6 @@
   'use strict';
   document.documentElement.classList.add('js');
 
-  const CONTACT_EMAIL = 'hello@teamamyoba.com';
-
   const qs = (selector, scope = document) => scope.querySelector(selector);
   const qsa = (selector, scope = document) => [...scope.querySelectorAll(selector)];
   const header = qs('.site-header');
@@ -62,61 +60,6 @@
     heroArt.addEventListener('pointerleave', () => { heroCluster.style.transform = ''; });
   }
 
-  const form = qs('#contact-form');
-  const response = qs('#form-response');
-  const buttonText = qs('#form-button-text');
-  if (CONTACT_EMAIL && buttonText) buttonText.textContent = 'Open email';
-
-  async function copyToClipboard(message) {
-    if (navigator.clipboard?.writeText && window.isSecureContext) {
-      await navigator.clipboard.writeText(message);
-      return;
-    }
-    const field = document.createElement('textarea');
-    field.value = message;
-    field.style.position = 'fixed';
-    field.style.opacity = '0';
-    document.body.appendChild(field);
-    field.select();
-    const success = document.execCommand('copy');
-    field.remove();
-    if (!success) throw new Error('Copy failed');
-  }
-
-  form?.addEventListener('submit', async event => {
-    event.preventDefault();
-    response.textContent = '';
-    response.classList.remove('error');
-    const fields = ['name', 'email', 'message'].map(name => qs(`[name="${name}"]`, form));
-    fields.forEach(field => field.setAttribute('aria-invalid', String(!field.checkValidity())));
-    const invalid = fields.find(field => !field.checkValidity());
-    if (invalid) {
-      response.classList.add('error');
-      response.textContent = invalid.validity.typeMismatch ? 'Check the email format.' : 'Please fill in every field.';
-      invalid.focus();
-      return;
-    }
-    const [name, email, message] = fields.map(field => field.value.trim());
-    const subject = 'A note for AMYOBA TEAM';
-    const body = `Hello, AMYOBA TEAM!\n\nName: ${name}\nEmail: ${email}\n\nThe idea:\n${message}\n`;
-    if (CONTACT_EMAIL) {
-      window.location.href = `mailto:${encodeURIComponent(CONTACT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      response.textContent = 'The email is ready — open your mail app to send it.';
-    } else {
-      try {
-        await copyToClipboard(`${subject}\n\n${body}`);
-        response.textContent = 'Done. The message is copied. Paste it into mail or a chat.';
-      } catch {
-        const target = qs('[name="message"]', form);
-        target.value = `${subject}\n\n${body}`;
-        target.focus();
-        target.select();
-        response.classList.add('error');
-        response.textContent = 'Copy is blocked: the text is ready and selected. Press Ctrl/Cmd+C.';
-      }
-    }
-  });
-  qsa('#contact-form input, #contact-form textarea').forEach(field => field.addEventListener('input', () => field.removeAttribute('aria-invalid')));
   const year = qs('#year');
   if (year) year.textContent = String(new Date().getFullYear());
 
