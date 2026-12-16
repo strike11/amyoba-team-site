@@ -64,12 +64,12 @@
 .cluster-flower i{position:absolute;right:6px;top:8px;font:normal 36px var(--font-display);color:#f3e7a4}
 .cluster-heads{position:absolute;inset:0;z-index:2;pointer-events:none}
 .cluster-heads img{position:absolute;height:auto}
-.head-diyor{width:144px;left:96px;top:14px;z-index:2;transform:rotate(-7deg)}
-.head-aleksandr{width:156px;left:214px;top:16px;z-index:3;transform:rotate(6deg)}
-.head-alisa{width:142px;left:66px;top:144px;z-index:4;transform:rotate(-7deg)}
-.head-emir{width:140px;left:214px;top:156px;z-index:4;transform:rotate(5deg)}
-.head-zayir{width:142px;left:108px;top:286px;z-index:5;transform:rotate(-5deg)}
-.head-djayhun{width:174px;left:212px;top:286px;z-index:6;transform:rotate(6deg)}
+.head-diyor{width:142px;left:96px;top:10px;z-index:2;transform:rotate(-7deg)}
+.head-aleksandr{width:154px;left:214px;top:12px;z-index:3;transform:rotate(6deg)}
+.head-zayir{width:140px;left:68px;top:144px;z-index:4;transform:rotate(-7deg)}
+.head-djayhun{width:174px;left:198px;top:152px;z-index:4;transform:rotate(6deg)}
+.head-alisa{width:140px;left:106px;top:276px;z-index:5;transform:rotate(-5deg)}
+.head-emir{width:140px;left:224px;top:294px;z-index:6;transform:rotate(5deg)}
 .cluster-mint{position:absolute;left:6px;bottom:42px;z-index:3;width:132px;height:132px;border-radius:50%;background:#93cfac;display:grid;place-items:center;box-shadow:-14px 8px 0 #b8e5c4;transform:rotate(-8deg)}
 .cluster-mint span{font:700 64px var(--font-display);color:#3f8762;transform:rotate(-16deg);line-height:1}
 .cluster-mint i{position:absolute;right:-8px;top:-6px;font:normal 36px var(--font-display);color:#6aa184}
