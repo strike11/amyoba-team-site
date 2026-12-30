@@ -26,10 +26,9 @@
   <meta name="twitter:description" content="Meet Amyoba Team, an independent group of friends designing and building thoughtful mobile apps.">
   <meta name="twitter:image" content="https://amyoba.com/assets/og.png?v=2">
   <meta name="twitter:image:alt" content="Amyoba Team, friends making apps together">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=7">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -146,16 +145,16 @@
       <section class="hero section" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <h1 id="hero-title" class="reveal">We are <span class="marker marker-yellow">Amyoba</span> <span class="marker marker-purple">Team.</span><span class="hero-spark" aria-hidden="true">✦</span></h1>
-            <p class="hero-desc reveal delay-2">We are six friends who design and build mobile apps together, independently. Meet the team and see how we work.</p>
-            <div class="hero-actions reveal delay-3">
+            <h1 id="hero-title">We are <span class="marker marker-yellow">Amyoba</span> <span class="marker marker-purple">Team.</span><span class="hero-spark" aria-hidden="true">✦</span></h1>
+            <p class="hero-desc">We are six friends who design and build mobile apps together, independently. Meet the team and see how we work.</p>
+            <div class="hero-actions">
               <a class="button button-dark" href="#team">Meet the team <span class="btn-arrow" aria-hidden="true">↘</span></a>
               <a class="text-link" href="#contact">Say hello <span aria-hidden="true">↗</span></a>
             </div>
-            <div class="hero-mini-note reveal delay-3"><span class="mini-hearts" aria-hidden="true">♡ ✦ ♡</span><span>design, code, and a little bit of love.</span></div>
+            <div class="hero-mini-note"><span class="mini-hearts" aria-hidden="true">♡ ✦ ♡</span><span>design, code, and a little bit of love.</span></div>
           </div>
 
-          <div class="hero-art reveal delay-2" aria-label="Amyoba Team, the six of us drawn as sticker heads, with a flower and a little note">
+          <div class="hero-art" aria-label="Amyoba Team, the six of us drawn as sticker heads, with a flower and a little note">
             <div class="art-backdrop"></div>
             <div class="little-star star-a" aria-hidden="true">✦</div>
             <div class="little-star star-b" aria-hidden="true">✦</div>
@@ -165,12 +164,12 @@
               <div class="cluster-sheet" aria-hidden="true"></div>
               <div class="cluster-flower" aria-hidden="true">✿<i>✦</i></div>
               <div class="cluster-heads" aria-hidden="true">
-                <img class="head head-aleksandr" src="assets/team/avatar-aleksandr.webp" alt="" width="966" height="966">
-                <img class="head head-djayhun" src="assets/team/avatar-djayhun.webp" alt="" width="773" height="684">
-                <img class="head head-diyor" src="assets/team/avatar-diyor.webp" alt="" width="826" height="933">
-                <img class="head head-alisa" src="assets/team/avatar-alisa.webp" alt="" width="822" height="1007">
-                <img class="head head-emir" src="assets/team/avatar-emir.webp" alt="" width="798" height="859">
-                <img class="head head-zayir" src="assets/team/avatar-zayir.webp" alt="" width="949" height="1001">
+                <img decoding="async" class="head head-aleksandr" src="assets/team/avatar-aleksandr.webp" alt="" width="966" height="966">
+                <img decoding="async" class="head head-djayhun" src="assets/team/avatar-djayhun.webp" alt="" width="773" height="684">
+                <img decoding="async" class="head head-diyor" src="assets/team/avatar-diyor.webp" alt="" width="826" height="933">
+                <img decoding="async" class="head head-alisa" src="assets/team/avatar-alisa.webp" alt="" width="822" height="1007">
+                <img decoding="async" class="head head-emir" src="assets/team/avatar-emir.webp" alt="" width="798" height="859">
+                <img decoding="async" class="head head-zayir" src="assets/team/avatar-zayir.webp" alt="" width="949" height="1001">
               </div>
               <div class="cluster-mint" aria-hidden="true"><span>↗</span><i>✦</i></div>
             </div>
@@ -229,7 +228,7 @@
           <div class="team-grid">
             <article class="team-card reveal">
               <div class="team-portrait team-portrait-sun">
-                <img loading="lazy" decoding="async" src="assets/team/diyor.jpg" alt="" width="640" height="640">
+                <img loading="lazy" decoding="async" src="assets/team/diyor.webp" alt="" width="640" height="640">
                 <span class="team-blob" aria-hidden="true"></span>
                 <span class="team-initials" aria-hidden="true">DB</span>
                 <span class="team-doodle doodle-star" aria-hidden="true">✦</span>
@@ -241,7 +240,7 @@
             </article>
             <article class="team-card reveal delay-1">
               <div class="team-portrait team-portrait-mint">
-                <img loading="lazy" decoding="async" src="assets/team/aleksandr.jpg" alt="" width="640" height="640">
+                <img loading="lazy" decoding="async" src="assets/team/aleksandr.webp" alt="" width="640" height="640">
                 <span class="team-blob" aria-hidden="true"></span>
                 <span class="team-initials" aria-hidden="true">AS</span>
                 <span class="team-doodle doodle-spark" aria-hidden="true">✦</span>
@@ -252,7 +251,7 @@
             </article>
             <article class="team-card reveal delay-2">
               <div class="team-portrait team-portrait-lilac">
-                <img loading="lazy" decoding="async" src="assets/team/alisa.jpg" alt="" width="640" height="640">
+                <img loading="lazy" decoding="async" src="assets/team/alisa.webp" alt="" width="640" height="640">
                 <span class="team-blob" aria-hidden="true"></span>
                 <span class="team-initials" aria-hidden="true">AA</span>
                 <span class="team-doodle doodle-flower" aria-hidden="true">✿</span>
@@ -263,7 +262,7 @@
             </article>
             <article class="team-card reveal">
               <div class="team-portrait team-portrait-sky">
-                <img loading="lazy" decoding="async" src="assets/team/djayhun.jpg" alt="" width="640" height="640">
+                <img loading="lazy" decoding="async" src="assets/team/djayhun.webp" alt="" width="640" height="640">
                 <span class="team-doodle doodle-spark" aria-hidden="true">✦</span>
               </div>
               <h3>Djayhun Abdullaev</h3>
@@ -271,7 +270,7 @@
             </article>
             <article class="team-card reveal delay-1">
               <div class="team-portrait team-portrait-butter">
-                <img loading="lazy" decoding="async" src="assets/team/zayir.jpg?v=2" alt="" width="640" height="640">
+                <img loading="lazy" decoding="async" src="assets/team/zayir.webp" alt="" width="640" height="640">
                 <span class="team-doodle doodle-star" aria-hidden="true">✦</span>
               </div>
               <h3>Zayir Abdullaev</h3>
@@ -279,7 +278,7 @@
             </article>
             <article class="team-card reveal delay-2">
               <div class="team-portrait team-portrait-peach">
-                <img loading="lazy" decoding="async" src="assets/team/emir.jpg" alt="" width="1080" height="1080">
+                <img loading="lazy" decoding="async" src="assets/team/emir.webp" alt="" width="640" height="640">
                 <span class="team-doodle doodle-note" aria-hidden="true">♪</span>
               </div>
               <h3>Emir Izzetov <span class="team-alias">cur4one</span></h3>
